@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Gallery Uploader",
+  "description": "A refined frontend interface for uploading character reference images to a backend for AI model training.",
+  "requestFramePermissions": []
+}
